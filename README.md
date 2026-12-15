@@ -38,22 +38,22 @@ Total: **5,917** lines of code across **37** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 592 · **Forks**: 20 · **Open issues**: 109 · **Contributors**: 14
+- **Stars**: 592 · **Forks**: 20 · **Open issues**: 110 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 139 · **Open PRs**: 0 · **Closed issues**: 97 · **Open issues**: 12 · **Commits**: 491
+- **Releases**: 42 · **Merged PRs**: 139 · **Open PRs**: 0 · **Closed issues**: 97 · **Open issues**: 13 · **Commits**: 491
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 1 | 0 | 0 | 2 | 6 |
-| last180d | 2026-06-17 | 1 | 4 | 0 | 1 | 2 | 8 |
-| 360d | 2025-12-19 | 8 | 29 | 0 | 15 | 4 | 63 |
-| last720d | 2024-12-24 | 27 | 86 | 0 | 46 | 7 | 279 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-16 | 0 | 1 | 0 | 0 | 3 | 6 |
+| last180d | 2026-06-18 | 1 | 4 | 0 | 1 | 3 | 8 |
+| 360d | 2025-12-20 | 8 | 29 | 0 | 15 | 5 | 63 |
+| last720d | 2024-12-25 | 27 | 86 | 0 | 46 | 8 | 279 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for pik lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:02:25Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:15:10Z._
