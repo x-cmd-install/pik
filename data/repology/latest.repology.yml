@@ -1,12 +1,56 @@
+- repo: nix_stable_25_11
+  srcname: pik
+  visiblename: pik
+  version: 0.27.0
+  origversion: null
+  status: outdated
+  summary: Process Interactive Kill
+  maintainers:
+    - benoit.dechezelles@gmail.com
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: pik
+  binname: pik
+  visiblename: pik
+  version: 1.0.1
+  origversion: 1.0.1-1
+  status: newest
+  summary: Process interactive kill
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: pik
+  visiblename: pik
+  version: 0.10.0
+  origversion: null
+  status: outdated
+  summary: Process Interactive Kill
+  maintainers:
+    - benoit.dechezelles@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: pik
+  visiblename: pik
+  version: 0.21.0
+  origversion: null
+  status: outdated
+  summary: Process Interactive Kill
+  maintainers:
+    - benoit.dechezelles@gmail.com
+  licenses:
+    - MIT
 - repo: altsisyphus
   srcname: pik
   binnames:
     - pik
     - pik-debuginfo
   visiblename: pik
-  version: 1.0.0
-  origversion: 1.0.0-alt1
-  status: outdated
+  version: 1.0.1
+  origversion: 1.0.1-alt1
+  status: newest
   summary: Process Interactive Kill.
   maintainers:
     - zerospirit@altlinux.org
@@ -79,50 +123,6 @@
   summary: Process interactive kill
   licenses:
     - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: pik
-  binname: pik
-  visiblename: pik
-  version: 1.0.1
-  origversion: 1.0.1-1
-  status: newest
-  summary: Process interactive kill
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: pik
-  visiblename: pik
-  version: 0.10.0
-  origversion: null
-  status: outdated
-  summary: Process Interactive Kill
-  maintainers:
-    - benoit.dechezelles@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: pik
-  visiblename: pik
-  version: 0.21.0
-  origversion: null
-  status: outdated
-  summary: Process Interactive Kill
-  maintainers:
-    - benoit.dechezelles@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: pik
-  visiblename: pik
-  version: 0.27.0
-  origversion: null
-  status: outdated
-  summary: Process Interactive Kill
-  maintainers:
-    - benoit.dechezelles@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: pik
   visiblename: pik
@@ -165,7 +165,7 @@
     - pik-debugsource
   visiblename: pik
   version: 1.0.1
-  origversion: 1.0.1-1.1
+  origversion: 1.0.1-1.2
   status: newest
   summary: Process Interactive Kill
   licenses:
